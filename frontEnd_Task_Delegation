@@ -1,0 +1,28 @@
+FRONT END TASK DELEGATION
+
+1) ACCOUNT LOGIN/SIGNUP
+*activity_home.xml
+*activity_login.xml
+*activity_sign_up.xml
+
+2) TASK TRACKER
+*activity_task_list
+*activity_add_task
+
+
+3) CHATBOT UI
+(paano to pop-up nalang ba to or part na sya ng ui ng task tracker?)
+*activity_main.xml
+*item_bot_message.xml
+*item_user_message.xml
+
+4) MISC
+*App name
+*App logo
+*dark mode and light mode implementation
+*loading screen
+*login_successful window
+*sign_up_successful window
+*login_failed
+*sign_up_failed
+
